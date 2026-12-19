@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: QQ 测试群
+    url: https://qm.qq.com/q/1138899732
+    about: 适合先咨询使用方式。需要定位的问题请优先创建 Issue 并附上诊断反馈包。
