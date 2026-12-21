@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "mirrorRevision": 1,
+  "keyId": "yume-prod-2026",
+  "mirrors": [
+    {
+      "kind": "github-prefix",
+      "url": "https://cdn.gh-proxy.org/",
+      "group": "fastly"
+    },
+    {
+      "kind": "github-prefix",
+      "url": "https://ghproxy.icu/",
+      "group": "ghproxy-icu"
+    },
+    {
+      "kind": "github-prefix",
+      "url": "https://gh.dpik.top/",
+      "group": "dpik"
+    },
+    {
+      "kind": "github-prefix",
+      "url": "https://hk.gh-proxy.org/",
+      "group": "ghproxy-hk"
+    },
+    {
+      "kind": "github-prefix",
+      "url": "https://gh-proxy.com/",
+      "group": "ghproxy-cf"
+    }
+  ]
+}
